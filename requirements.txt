@@ -1,0 +1,14 @@
+# Core environment and numerical modeling
+gymnasium
+numpy
+scipy
+
+# Data handling and exploratory analysis
+pandas
+matplotlib
+seaborn
+
+# Reinforcement learning and demo
+stable-baselines3
+torch
+streamlit
